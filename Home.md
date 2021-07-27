@@ -1,4 +1,4 @@
 Welcome to the bblow-bond-rotation wiki!
 
 ---
-- [data](/data)
+- [2021-05-21](./2021-05-21.csv)
